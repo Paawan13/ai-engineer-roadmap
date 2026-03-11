@@ -2,6 +2,12 @@
 
 A comprehensive roadmap to becoming an AI Engineer in 2025. This repository is organized into phases, each covering essential concepts and skills.
 
+## Visual Roadmap
+
+Open the interactive diagram in Excalidraw: **[ai-engineer-roadmap.excalidraw](./ai-engineer-roadmap.excalidraw)**
+
+> To view: Go to [excalidraw.com](https://excalidraw.com), click "Open" and select the `.excalidraw` file.
+
 ## Roadmap Overview
 
 ```
